@@ -9,8 +9,8 @@ http://localhost:8081. All styling and images are local.
 
 A.ON is the first product. Its own website, downloads and invitations live at
 https://aonx.nekoweb.org. The download button links directly to the current signed
-release at the stable `/downloads/AON.exe` address. The sibling app's `scripts/prepare-web-release.cjs` updates release.json
-and the static fallback link here as part of preparing a new public release.
+final build at `/downloads/AON.exe`. The app's `scripts/prepare-web-release.cjs`
+updates `release.json` and the static fallback link when staging a signed final build.
 Upload the A.ON download artifacts before publishing updated links here.
 
 ## License
